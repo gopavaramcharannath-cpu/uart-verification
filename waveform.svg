@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 328" width="1000" height="328">
+<rect width="100%" height="100%" fill="#101d30" rx="14"/>
+<g font-family="monospace" font-size="16" fill="#dceaff">
+<text x="24" y="32" fill="#63dfc6">RTL SIMULATION</text><text x="972" y="32" text-anchor="end">TIME (ns)</text>
+<path d="M132.0 48V292" stroke="#30435b"/><text x="132.0" y="315" text-anchor="middle">0</text>
+<path d="M270.0 48V292" stroke="#30435b"/><text x="270.0" y="315" text-anchor="middle">25</text>
+<path d="M408.0 48V292" stroke="#30435b"/><text x="408.0" y="315" text-anchor="middle">50</text>
+<path d="M546.0 48V292" stroke="#30435b"/><text x="546.0" y="315" text-anchor="middle">75</text>
+<path d="M684.0 48V292" stroke="#30435b"/><text x="684.0" y="315" text-anchor="middle">100</text>
+<path d="M822.0 48V292" stroke="#30435b"/><text x="822.0" y="315" text-anchor="middle">125</text>
+<path d="M960.0 48V292" stroke="#30435b"/><text x="960.0" y="315" text-anchor="middle">150</text>
+<text x="24" y="74">clk</text>
+<polyline fill="none" stroke="#8caacc" stroke-width="2.4" points="132.0,81 159.6,81 159.6,57 187.2,57 187.2,81 214.8,81 214.8,57 242.4,57 242.4,81 270.0,81 270.0,57 297.6,57 297.6,81 325.2,81 325.2,57 352.8,57 352.8,81 380.4,81 380.4,57 408.0,57 408.0,81 435.6,81 435.6,57 463.2,57 463.2,81 490.8,81 490.8,57 518.4,57 518.4,81 546.0,81 546.0,57 573.6,57 573.6,81 601.2,81 601.2,57 628.8,57 628.8,81 656.4,81 656.4,57 684.0,57 684.0,81 711.6,81 711.6,57 739.2,57 739.2,81 766.8,81 766.8,57 794.4,57 794.4,81 822.0,81 822.0,57 849.6,57 849.6,81 877.2,81 877.2,57 904.8,57 904.8,81 932.4,81 932.4,57 960.0,57"/>
+<text x="24" y="122">start</text>
+<polyline fill="none" stroke="#67dfc5" stroke-width="2.4" points="132.0,129 242.4,129 242.4,105 297.6,105 297.6,129 960.0,129"/>
+<text x="24" y="170">tx</text>
+<polyline fill="none" stroke="#ffc579" stroke-width="2.4" points="132.0,153 325.2,153 325.2,177 380.4,177 380.4,153 435.6,153 435.6,177 490.8,177 490.8,153 546.0,153 546.0,177 656.4,177 656.4,153 711.6,153 711.6,177 766.8,177 766.8,153 960.0,153"/>
+<text x="24" y="218">tx_done</text>
+<polyline fill="none" stroke="#88c7ff" stroke-width="2.4" points="132.0,225 822.0,225 822.0,201 877.2,201 877.2,225 960.0,225"/>
+<text x="24" y="266">rx_done</text>
+<polyline fill="none" stroke="#8caacc" stroke-width="2.4" points="132.0,273 932.4,273 932.4,249 960.0,249"/>
+</g></svg>

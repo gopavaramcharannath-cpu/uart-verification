@@ -1,0 +1,4 @@
+VCD info: dumpfile trace.vcd opened for output.
+PASS 256 unique bytes: 8N1 wire, loopback and completion timing
+PASS invalid stop bit rejected (0xFF)
+tb.sv:39: $finish called at 35990000 (1ps)
